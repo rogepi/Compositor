@@ -12830,6 +12830,2776 @@
           }
         }
       }
+    },
+    " · Feather %lld px" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : " · 羽化 %lld 像素"
+          }
+        }
+      }
+    },
+    "%@ · Original" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ · 原始"
+          }
+        }
+      }
+    },
+    "%lld layers have nothing to export" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld 个图层没有可导出的内容"
+          }
+        }
+      }
+    },
+    "%lld ms" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld 毫秒"
+          }
+        }
+      }
+    },
+    "%lld ms · %@ fps" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld 毫秒 · %@ fps"
+          }
+        }
+      }
+    },
+    "%lld of these files already exist in “%@”. Replace them?" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "其中 %lld 个文件已存在于“%@”。要替换吗？"
+          }
+        }
+      }
+    },
+    "1 frame · Still canvas" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 帧 · 静态画布"
+          }
+        }
+      }
+    },
+    "A layer with no visible pixels, such as an adjustment layer, isn’t saved as a PNG." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "没有可见像素的图层（例如调整图层）不会存为 PNG。"
+          }
+        }
+      }
+    },
+    "Add Compositor to your AI app" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "将 Compositor 添加到你的 AI 应用"
+          }
+        }
+      }
+    },
+    "Add Light" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "添加光源"
+          }
+        }
+      }
+    },
+    "Adds Compositor to ChatGPT." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "将 Compositor 添加到 ChatGPT。"
+          }
+        }
+      }
+    },
+    "Adds Compositor to Claude as an extension." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "将 Compositor 作为扩展添加到 Claude。"
+          }
+        }
+      }
+    },
+    "Align" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "对齐"
+          }
+        }
+      }
+    },
+    "Allow MCP control" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "允许 MCP 控制"
+          }
+        }
+      }
+    },
+    "Anamorphic Flare" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "变形光斑"
+          }
+        }
+      }
+    },
+    "Animated GIF: select it to show its frames under the canvas" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "动画 GIF：选中后可在画布下方显示其帧"
+          }
+        }
+      }
+    },
+    "Appearance" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "外观"
+          }
+        }
+      }
+    },
+    "Bokeh" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "散景"
+          }
+        }
+      }
+    },
+    "Both Ways" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "双向"
+          }
+        }
+      }
+    },
+    "Bottom Edges" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "底对齐"
+          }
+        }
+      }
+    },
+    "Brightness" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "亮度"
+          }
+        }
+      }
+    },
+    "Cap" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "端点"
+          }
+        }
+      }
+    },
+    "Cat's Eye" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "猫眼"
+          }
+        }
+      }
+    },
+    "Change GIF Delays" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "更改 GIF 延迟"
+          }
+        }
+      }
+    },
+    "Changes" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "更改"
+          }
+        }
+      }
+    },
+    "Channel Pack" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "通道打包"
+          }
+        }
+      }
+    },
+    "ChatGPT isn't on this Mac." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "此 Mac 上未安装 ChatGPT。"
+          }
+        }
+      }
+    },
+    "Check for updates automatically" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自动检查更新"
+          }
+        }
+      }
+    },
+    "Choke" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "收束"
+          }
+        }
+      }
+    },
+    "Choose a JPEG, PNG, GIF, HEIC, HEIF, TIFF, WebP, PDF, or Photoshop (PSD) file." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "请选择 JPEG、PNG、GIF、HEIC、HEIF、TIFF、WebP、PDF 或 Photoshop (PSD) 文件。"
+          }
+        }
+      }
+    },
+    "Choose a folder for the layers’ PNGs." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "为这些图层的 PNG 选择文件夹。"
+          }
+        }
+      }
+    },
+    "Choose the light's color" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "选择光源颜色"
+          }
+        }
+      }
+    },
+    "Choose this light's color" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "选择此光源的颜色"
+          }
+        }
+      }
+    },
+    "Claude isn't on this Mac." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "此 Mac 上未安装 Claude。"
+          }
+        }
+      }
+    },
+    "Clear All" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "全部清除"
+          }
+        }
+      }
+    },
+    "Clear search" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "清除搜索"
+          }
+        }
+      }
+    },
+    "Click Install in Claude to finish." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在 Claude 中点击“安装”以完成。"
+          }
+        }
+      }
+    },
+    "Click or drag on the canvas to move the center" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在画布上单击或拖动以移动中心"
+          }
+        }
+      }
+    },
+    "Click or drag on the canvas to move the light" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在画布上单击或拖动以移动光源"
+          }
+        }
+      }
+    },
+    "Close search" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "关闭搜索"
+          }
+        }
+      }
+    },
+    "Close the filter and add the depth the haze goes by as a new layer: white is near, black is far" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "关闭滤镜，并将雾气依据的深度添加为新图层：白色表示近，黑色表示远"
+          }
+        }
+      }
+    },
+    "Close the search" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "关闭搜索"
+          }
+        }
+      }
+    },
+    "Color Noise" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "颜色杂色"
+          }
+        }
+      }
+    },
+    "Color Picker (Fill Color)" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "拾色器（填充色）"
+          }
+        }
+      }
+    },
+    "Color Picker (Light %lld)" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "拾色器（光源 %lld）"
+          }
+        }
+      }
+    },
+    "Color Picker (Stroke Color)" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "拾色器（描边色）"
+          }
+        }
+      }
+    },
+    "Color of the next line" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "下一条直线的颜色"
+          }
+        }
+      }
+    },
+    "Color of the selected line" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "所选直线的颜色"
+          }
+        }
+      }
+    },
+    "Connect" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "连接"
+          }
+        }
+      }
+    },
+    "Connected" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已连接"
+          }
+        }
+      }
+    },
+    "Connected. Ask ChatGPT in a new chat." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已连接。请在新对话中向 ChatGPT 发出请求。"
+          }
+        }
+      }
+    },
+    "Connected. Ask Claude in a new chat." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已连接。请在新对话中向 Claude 发出请求。"
+          }
+        }
+      }
+    },
+    "Connected. Restart ChatGPT to start using it." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已连接。重新启动 ChatGPT 后即可使用。"
+          }
+        }
+      }
+    },
+    "Copied" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已拷贝"
+          }
+        }
+      }
+    },
+    "Copies" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "副本"
+          }
+        }
+      }
+    },
+    "Copies to one side of the picture, or out to both" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "向画面一侧复制，或向两侧同时复制"
+          }
+        }
+      }
+    },
+    "Copy Setup" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "拷贝设置"
+          }
+        }
+      }
+    },
+    "Couldn’t export layers" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法导出图层"
+          }
+        }
+      }
+    },
+    "Create a canvas or import a file." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "创建画布或导入文件。"
+          }
+        }
+      }
+    },
+    "Current color" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "当前颜色"
+          }
+        }
+      }
+    },
+    "Custom ratio" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自定义比例"
+          }
+        }
+      }
+    },
+    "Custom…" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自定…"
+          }
+        }
+      }
+    },
+    "Dark appearance" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "深色"
+          }
+        }
+      }
+    },
+    "Dashed" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "虚线"
+          }
+        }
+      }
+    },
+    "Dashes of the selected line; they grow with its width" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "所选直线的虚线样式；虚线随线宽增大"
+          }
+        }
+      }
+    },
+    "Delete GIF Frame" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "删除 GIF 帧"
+          }
+        }
+      }
+    },
+    "Delete GIF Frames" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "删除多个 GIF 帧"
+          }
+        }
+      }
+    },
+    "Depth Contrast" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "深度对比"
+          }
+        }
+      }
+    },
+    "Direction" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "方向"
+          }
+        }
+      }
+    },
+    "Disconnect" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "断开连接"
+          }
+        }
+      }
+    },
+    "Disconnected. To remove it from Claude too, use Claude's Settings › Plugins." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已断开连接。若要从 Claude 中一并移除，请使用 Claude 的“设置 › 插件”。"
+          }
+        }
+      }
+    },
+    "Distances" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "距离"
+          }
+        }
+      }
+    },
+    "Distribute" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "分布"
+          }
+        }
+      }
+    },
+    "Dotted" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "点线"
+          }
+        }
+      }
+    },
+    "Duplicate GIF Frame" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "复制 GIF 帧"
+          }
+        }
+      }
+    },
+    "Each channel from a layer, read as grayscale · PNG" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "每个通道取自一个图层，按灰度读取 · PNG"
+          }
+        }
+      }
+    },
+    "Effect" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "效果"
+          }
+        }
+      }
+    },
+    "Enabled masks apply here, as on the canvas. Drag or scroll to move around; double-click switches between Fit and 100%." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "启用的蒙版会像在画布上一样在此生效。拖动或滚动可平移；双击可在适合尺寸与 100% 之间切换。"
+          }
+        }
+      }
+    },
+    "Encoding frame %lld of %lld…" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正在编码第 %lld 帧，共 %lld 帧…"
+          }
+        }
+      }
+    },
+    "Enter a positive ratio within the document size limits." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "请输入文档尺寸限制内的正数比例。"
+          }
+        }
+      }
+    },
+    "Expand or collapse folder" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "展开或折叠组"
+          }
+        }
+      }
+    },
+    "Export" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "导出"
+          }
+        }
+      }
+    },
+    "Export %lld Layers as PNGs" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "导出 %lld 个图层为 PNG"
+          }
+        }
+      }
+    },
+    "Export Layer as PNG" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "导出图层为 PNG"
+          }
+        }
+      }
+    },
+    "Export Layer as PNG…" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "导出图层为 PNG…"
+          }
+        }
+      }
+    },
+    "Export Layers as PNGs…" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "导出多个图层为 PNG…"
+          }
+        }
+      }
+    },
+    "Extract Depth" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "提取深度"
+          }
+        }
+      }
+    },
+    "Fill color" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "填充颜色"
+          }
+        }
+      }
+    },
+    "Fill color of the selected shape" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "所选形状的填充颜色"
+          }
+        }
+      }
+    },
+    "Filter the layer list" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "筛选图层列表"
+          }
+        }
+      }
+    },
+    "Filter to adjustment layers" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "筛选调整图层"
+          }
+        }
+      }
+    },
+    "Filter to folder layers" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "筛选组图层"
+          }
+        }
+      }
+    },
+    "Filter to image layers" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "筛选图像图层"
+          }
+        }
+      }
+    },
+    "Filter to shape layers" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "筛选形状图层"
+          }
+        }
+      }
+    },
+    "Filter to text layers" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "筛选文本图层"
+          }
+        }
+      }
+    },
+    "Filter to the selected layers" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "筛选所选图层"
+          }
+        }
+      }
+    },
+    "Finding the subject…" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正在查找主体…"
+          }
+        }
+      }
+    },
+    "Forever" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "永久"
+          }
+        }
+      }
+    },
+    "Frame %lld" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "第 %lld 帧"
+          }
+        }
+      }
+    },
+    "Frame %lld of %lld" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "第 %lld 帧，共 %lld 帧"
+          }
+        }
+      }
+    },
+    "Frame delay" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "帧延迟"
+          }
+        }
+      }
+    },
+    "Frames" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "帧"
+          }
+        }
+      }
+    },
+    "Fringe" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "色边"
+          }
+        }
+      }
+    },
+    "GIF frame" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GIF 帧"
+          }
+        }
+      }
+    },
+    "GIF keeps fully transparent or opaque pixels; soft edges use a 50% threshold." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GIF 只保留完全透明或不透明的像素；柔和边缘按 50% 阈值处理。"
+          }
+        }
+      }
+    },
+    "General" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "通用"
+          }
+        }
+      }
+    },
+    "Getting depth…" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正在获取深度…"
+          }
+        }
+      }
+    },
+    "Grab Frame" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "抓取帧"
+          }
+        }
+      }
+    },
+    "Grab Movie Frame" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "抓取影片帧"
+          }
+        }
+      }
+    },
+    "Grid Settings" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "网格设置"
+          }
+        }
+      }
+    },
+    "Haze" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "雾气"
+          }
+        }
+      }
+    },
+    "Hexagon" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "六边形"
+          }
+        }
+      }
+    },
+    "Hide Layers" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "隐藏图层"
+          }
+        }
+      }
+    },
+    "Horizontal Centers" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "水平居中"
+          }
+        }
+      }
+    },
+    "Horizontal Spacing" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "水平分布"
+          }
+        }
+      }
+    },
+    "How big the light is" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "光源的大小"
+          }
+        }
+      }
+    },
+    "How bright a light has to be to flare; near 100, only the biggest, brightest spots" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "光线需要多亮才会产生光斑；接近 100 时仅最大最亮的光点会出现"
+          }
+        }
+      }
+    },
+    "How bright a light has to be to sparkle; near 100, only the biggest, brightest spots" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "光线需要多亮才会产生星芒；接近 100 时仅最大最亮的光点会出现"
+          }
+        }
+      }
+    },
+    "How bright the beams are" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "光束的亮度"
+          }
+        }
+      }
+    },
+    "How brightly lights open into discs" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "光点形成圆盘的明亮程度"
+          }
+        }
+      }
+    },
+    "How far apart the copies are" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "副本之间的间距"
+          }
+        }
+      }
+    },
+    "How far from the light the beams reach" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "光束从光源延伸的距离"
+          }
+        }
+      }
+    },
+    "How far into the scene the haze begins: low reaches up to the camera, high leaves all but the farthest parts clear" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "雾气从场景多远处开始：较低时一直延伸到镜头前，较高时除最远处外都保持清晰"
+          }
+        }
+      }
+    },
+    "How far out of focus: the size of each disc" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "失焦程度：每个圆盘的大小"
+          }
+        }
+      }
+    },
+    "How far the colors spread apart, red one way and blue the other" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "颜色分离的距离，红色向一侧、蓝色向另一侧"
+          }
+        }
+      }
+    },
+    "How far the lens's coatings turn each streak blue along its length; none keeps the light's own color" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "镜头镀膜使每条光带沿长度方向偏蓝的程度；0 时保留光线原本的颜色"
+          }
+        }
+      }
+    },
+    "How far the light spreads" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "光线的扩散范围"
+          }
+        }
+      }
+    },
+    "How far the light wraps around the subject's edges" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "光线围绕主体边缘的包裹范围"
+          }
+        }
+      }
+    },
+    "How far the spikes reach" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "尖角的延伸距离"
+          }
+        }
+      }
+    },
+    "How far the streaks reach across the picture" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "光带横跨画面的距离"
+          }
+        }
+      }
+    },
+    "How fine the detail it sharpens: small for crisp texture, larger for a punchier look" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "锐化细节的粗细：较小适合清晰纹理，较大更有冲击力"
+          }
+        }
+      }
+    },
+    "How many pixels to expand, contract or feather the selection by" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "将选区扩展、收缩或羽化的像素数"
+          }
+        }
+      }
+    },
+    "How many spikes each light has, as the lens's aperture blades make them" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "每个光点的尖角数，如同镜头光圈叶片形成的那样"
+          }
+        }
+      }
+    },
+    "How many times the picture echoes, each fainter" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画面回响的次数，每次更淡"
+          }
+        }
+      }
+    },
+    "How much colored speckle is smoothed into the colors around it" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "彩色噪点被平滑融入周围颜色的程度"
+          }
+        }
+      }
+    },
+    "How much fine texture and edges are kept while the grain is smoothed" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "平滑颗粒时保留细纹理和边缘的程度"
+          }
+        }
+      }
+    },
+    "How much grain is smoothed from the picture's brightness" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "从画面亮度中平滑掉的颗粒量"
+          }
+        }
+      }
+    },
+    "How much light scatters: a soft halo around bright areas, and gently lifted shadows" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "光线散射的程度：亮部周围形成柔和光晕，阴影被轻微提亮"
+          }
+        }
+      }
+    },
+    "How much the beams break up into separate shafts" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "光束分解为独立光柱的程度"
+          }
+        }
+      }
+    },
+    "How strongly edges and fine detail are brought out" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "边缘和细节的强化程度"
+          }
+        }
+      }
+    },
+    "How the light ends on the inside: low feathers it off softly from the edge, high holds it bright and ends it crisply" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "光线在内侧的收束方式：较低时从边缘柔和渐隐，较高时保持明亮并干脆结束"
+          }
+        }
+      }
+    },
+    "How the line's ends, and each of its dashes and dots, are finished" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "直线的两端以及每个虚线和点线端点的样式"
+          }
+        }
+      }
+    },
+    "How thick the air is: haze lit by the light, thinner in front of the subject" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "空气的浓厚度：雾气被光线照亮，主体前方更稀薄"
+          }
+        }
+      }
+    },
+    "How this line's ends are finished" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "这条直线的端点样式"
+          }
+        }
+      }
+    },
+    "Import a file or add a blank layer." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "导入文件或添加空白图层。"
+          }
+        }
+      }
+    },
+    "Import…" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "导入…"
+          }
+        }
+      }
+    },
+    "Installed version" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已安装版本"
+          }
+        }
+      }
+    },
+    "Intensity" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "强度"
+          }
+        }
+      }
+    },
+    "Keep Subject Clear" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保持主体清晰"
+          }
+        }
+      }
+    },
+    "Keep the subject clear of the haze; off, it's hazed by its own distance, so a figure far off is misted" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使主体不受雾气影响；关闭时主体会按自身距离被雾化，因此远处的人物会显得朦胧"
+          }
+        }
+      }
+    },
+    "Keep transparent areas" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保留透明区域"
+          }
+        }
+      }
+    },
+    "Last checked" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "上次检查"
+          }
+        }
+      }
+    },
+    "Layers, folders and masks kept · sRGB" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保留图层、组和蒙版 · sRGB"
+          }
+        }
+      }
+    },
+    "Left Edges" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "左对齐"
+          }
+        }
+      }
+    },
+    "Length" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "长度"
+          }
+        }
+      }
+    },
+    "Lens Effects" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "镜头效果"
+          }
+        }
+      }
+    },
+    "Let the lights glow in the air around the subject, blending them into the background" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "让光源在主体周围的空气中发光，并与背景融合"
+          }
+        }
+      }
+    },
+    "Lets AI apps view and edit your open projects." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "允许 AI 应用查看和编辑你打开的项目。"
+          }
+        }
+      }
+    },
+    "Light %lld" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "光源 %lld"
+          }
+        }
+      }
+    },
+    "Light appearance" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "浅色"
+          }
+        }
+      }
+    },
+    "Light gathered at each disc's rim, as some lenses draw it" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "光线聚集在每个圆盘的边缘，如同某些镜头呈现的效果"
+          }
+        }
+      }
+    },
+    "Light the subject from another side as well" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "再从另一侧照亮主体"
+          }
+        }
+      }
+    },
+    "Linear splits along one direction; Radial splits outwards from a center, sharp there" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "线性沿单一方向分离；径向从中心向外分离，中心保持清晰"
+          }
+        }
+      }
+    },
+    "Long Dash" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "长划线"
+          }
+        }
+      }
+    },
+    "Loop" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "循环"
+          }
+        }
+      }
+    },
+    "Mist" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "薄雾"
+          }
+        }
+      }
+    },
+    "Movie playhead" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "影片播放头"
+          }
+        }
+      }
+    },
+    "Movie unavailable. Right-click the timeline to relink and play." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "影片不可用。右键单击时间轴以重新链接并播放。"
+          }
+        }
+      }
+    },
+    "Movie unavailable. Right-click the timeline to relink and scrub." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "影片不可用。右键单击时间轴以重新链接并拖动浏览。"
+          }
+        }
+      }
+    },
+    "Mute movie" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "静音影片"
+          }
+        }
+      }
+    },
+    "Never" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "从未"
+          }
+        }
+      }
+    },
+    "New Group" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新建组"
+          }
+        }
+      }
+    },
+    "New filter layer" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新建滤镜图层"
+          }
+        }
+      }
+    },
+    "No layers match the filter." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "没有符合筛选条件的图层。"
+          }
+        }
+      }
+    },
+    "Once" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一次"
+          }
+        }
+      }
+    },
+    "One Way" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "单向"
+          }
+        }
+      }
+    },
+    "Open Again" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "再次打开"
+          }
+        }
+      }
+    },
+    "Other formats: TIFF, PDF and GIF, Channel Pack for game textures, and PSD to keep the layers for Photoshop" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "其他格式：TIFF、PDF 和 GIF；用于游戏贴图的通道打包；以及保留图层供 Photoshop 使用的 PSD"
+          }
+        }
+      }
+    },
+    "Other formats: TIFF, PDF and GIF, EXR to keep light brighter than white, Channel Pack for game textures, and PSD to keep the layers for Photoshop" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "其他格式：TIFF、PDF 和 GIF；保留亮度高于白色的 EXR；用于游戏贴图的通道打包；以及保留图层供 Photoshop 使用的 PSD"
+          }
+        }
+      }
+    },
+    "Oval" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "椭圆形"
+          }
+        }
+      }
+    },
+    "Paste into Terminal." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "粘贴到“终端”。"
+          }
+        }
+      }
+    },
+    "Pasted Image" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "粘贴的图像"
+          }
+        }
+      }
+    },
+    "Pause animation preview" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "暂停动画预览"
+          }
+        }
+      }
+    },
+    "Pause the animation preview." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "暂停动画预览。"
+          }
+        }
+      }
+    },
+    "Pen pressure sets the opacity: a light touch paints fainter, up to the brush’s Opacity" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "压感控制不透明度：轻触时绘制更淡，最高到画笔的不透明度"
+          }
+        }
+      }
+    },
+    "Pen pressure sets the size: a light touch paints a thinner line" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "压感控制大小：轻触时绘制更细的线条"
+          }
+        }
+      }
+    },
+    "Play animation preview" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "播放动画预览"
+          }
+        }
+      }
+    },
+    "Play the animation preview." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "播放动画预览。"
+          }
+        }
+      }
+    },
+    "Points" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "尖角数"
+          }
+        }
+      }
+    },
+    "Preserve Details" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保留细节"
+          }
+        }
+      }
+    },
+    "Pressure for opacity" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "压感控制不透明度"
+          }
+        }
+      }
+    },
+    "Pressure for size" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "压感控制大小"
+          }
+        }
+      }
+    },
+    "Prism" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "棱镜"
+          }
+        }
+      }
+    },
+    "RGB Split" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RGB 分离"
+          }
+        }
+      }
+    },
+    "Read what changed in each version on GitHub." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在 GitHub 上查看每个版本的更改内容。"
+          }
+        }
+      }
+    },
+    "Reduce Noise" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "减少杂色"
+          }
+        }
+      }
+    },
+    "Release Notes" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "发行说明"
+          }
+        }
+      }
+    },
+    "Relink Movie" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "重新链接影片"
+          }
+        }
+      }
+    },
+    "Remove this light" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "移除此光源"
+          }
+        }
+      }
+    },
+    "Replace" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "替换"
+          }
+        }
+      }
+    },
+    "Reset all" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "全部复位"
+          }
+        }
+      }
+    },
+    "Reset colors to black and white (D)" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "将颜色复位为黑白 (D)"
+          }
+        }
+      }
+    },
+    "Revert Changes" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "还原更改"
+          }
+        }
+      }
+    },
+    "Right Edges" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "右对齐"
+          }
+        }
+      }
+    },
+    "Rim Light" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "轮廓光"
+          }
+        }
+      }
+    },
+    "Ring" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "光环"
+          }
+        }
+      }
+    },
+    "Round" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "圆形"
+          }
+        }
+      }
+    },
+    "Round this rectangle's corners by this many pixels; 0 keeps them square" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "将矩形的角圆化这么多像素；0 保持直角"
+          }
+        }
+      }
+    },
+    "Same for all" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "全部相同"
+          }
+        }
+      }
+    },
+    "Sample color" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "取样颜色"
+          }
+        }
+      }
+    },
+    "Search Fonts" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "搜索字体"
+          }
+        }
+      }
+    },
+    "Search layers" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "搜索图层"
+          }
+        }
+      }
+    },
+    "Search layers by name" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "按名称搜索图层"
+          }
+        }
+      }
+    },
+    "Select Movie Frame" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "选择影片帧"
+          }
+        }
+      }
+    },
+    "Selection %lld × %lld px" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "选区 %lld × %lld 像素"
+          }
+        }
+      }
+    },
+    "Set a radius above 0 to use smooth corners." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "将半径设为大于 0 才能使用平滑拐角。"
+          }
+        }
+      }
+    },
+    "Settings" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "设置"
+          }
+        }
+      }
+    },
+    "Shafts" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "光柱"
+          }
+        }
+      }
+    },
+    "Shape Style" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "形状样式"
+          }
+        }
+      }
+    },
+    "Sharpen" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "锐化"
+          }
+        }
+      }
+    },
+    "Shortcuts" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "快捷键"
+          }
+        }
+      }
+    },
+    "Show Extras" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "显示额外内容"
+          }
+        }
+      }
+    },
+    "Show Layers" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "显示图层"
+          }
+        }
+      }
+    },
+    "Show only some kinds of layer" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "仅显示某些类型的图层"
+          }
+        }
+      }
+    },
+    "Smear the split into streaks along its direction" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "沿其方向将分离的通道拉成条纹"
+          }
+        }
+      }
+    },
+    "Smooth Corners" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "平滑拐角"
+          }
+        }
+      }
+    },
+    "Soften the copies, more the farther they're pushed" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "柔化副本，偏移越远越柔"
+          }
+        }
+      }
+    },
+    "Software Update" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "软件更新"
+          }
+        }
+      }
+    },
+    "Solid" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "实线"
+          }
+        }
+      }
+    },
+    "Solid, dashed or dotted; dashes grow with the line's width" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "实线、虚线或点线；虚线随线宽增大"
+          }
+        }
+      }
+    },
+    "Some dropped items couldn’t be read. Drag JPEG, PNG, GIF, HEIC, HEIF, TIFF, WebP, PDF, or Photoshop (PSD) files from Finder." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "部分拖入的项目无法读取。请从访达拖动 JPEG、PNG、GIF、HEIC、HEIF、TIFF、WebP、PDF 或 Photoshop (PSD) 文件。"
+          }
+        }
+      }
+    },
+    "Split Channels" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "拆分通道"
+          }
+        }
+      }
+    },
+    "Split each copy's red and blue apart, as glass does; 0 keeps the copies crisp" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "像玻璃那样将每个副本的红蓝通道分离；0 时副本保持清晰"
+          }
+        }
+      }
+    },
+    "Split the layer's original channels into four grayscale layers, Red, Green, Blue and Alpha, for Export As › Channel Pack. Color under fully transparent pixels can't be recovered" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "将该图层的原始通道拆分为红、绿、蓝和 Alpha 四个灰度图层，供“导出为 › 通道打包”使用。完全透明像素下方的颜色无法恢复"
+          }
+        }
+      }
+    },
+    "Split to Layers" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "拆分到图层"
+          }
+        }
+      }
+    },
+    "Spread out depths bunched together, such as a distant city, so the haze builds through them in steps; 0 keeps the depth as the model sees it" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "拉开挤在一起的深度（例如远处的城市），让雾气在其中分层累积；0 时保持模型看到的深度"
+          }
+        }
+      }
+    },
+    "Starburst" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "星芒"
+          }
+        }
+      }
+    },
+    "Stroke color" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "描边颜色"
+          }
+        }
+      }
+    },
+    "Stroke drawn inside the shape, in pixels. 0 draws none" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在形状内部绘制的描边，单位为像素。0 表示不绘制"
+          }
+        }
+      }
+    },
+    "Text fields keep standard macOS editing keys. Dialogs share the Apply/Cancel assignments above. Numeric fields use Up/Down, with Shift for larger steps. Standard macOS commands include ⌘Q to quit and ⌃⌘F for full screen." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "文本栏保留标准 macOS 编辑按键。对话框共用上方的“应用/取消”快捷键。数值栏使用上/下方向键，按住 Shift 可加大步长。标准 macOS 命令包括 ⌘Q 退出和 ⌃⌘F 全屏。"
+          }
+        }
+      }
+    },
+    "The aperture's shape: round wide open, a hexagon of blades, an anamorphic oval, or a cat's eye toward the edges" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "光圈形状：全开时圆形、叶片形成六边形、变形宽银幕的椭圆形，或边缘处的猫眼形"
+          }
+        }
+      }
+    },
+    "The color before: click to go back to it" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "原来的颜色：单击可回到该颜色"
+          }
+        }
+      }
+    },
+    "The copied GIFs exceed this project’s animation memory limit." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "复制的 GIF 超出此项目的动画内存限制。"
+          }
+        }
+      }
+    },
+    "This PDF is password-protected. Save an unlocked copy, then import that." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "此 PDF 受密码保护。请先保存一份未加密的副本，再导入该副本。"
+          }
+        }
+      }
+    },
+    "This animation has more than %@ frames, which exceeds the current timeline limit." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "此动画的帧数超过 %@，超出当前时间轴限制。"
+          }
+        }
+      }
+    },
+    "This project uses format version %lld. This app supports versions 1–%lld and 27." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "此项目使用格式版本 %lld。此应用支持 1–%lld 和 27 版。"
+          }
+        }
+      }
+    },
+    "Top Edges" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "顶对齐"
+          }
+        }
+      }
+    },
+    "Transparency" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "透明度"
+          }
+        }
+      }
+    },
+    "Turn on Allow MCP control to connect AI apps." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "打开“允许 MCP 控制”以连接 AI 应用。"
+          }
+        }
+      }
+    },
+    "Unmute movie" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "取消影片静音"
+          }
+        }
+      }
+    },
+    "Up to 256 colors · sRGB" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最多 256 色 · sRGB"
+          }
+        }
+      }
+    },
+    "Updates" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "更新"
+          }
+        }
+      }
+    },
+    "Use smooth squircle corners at 60% smoothing, matching Figma's iOS setting" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用 60% 平滑度的圆角矩形，与 Figma 的 iOS 设置一致"
+          }
+        }
+      }
+    },
+    "Vertical Centers" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "垂直居中"
+          }
+        }
+      }
+    },
+    "Vertical Spacing" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "垂直分布"
+          }
+        }
+      }
+    },
+    "View GitHub Releases" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "查看 GitHub 发行版"
+          }
+        }
+      }
+    },
+    "Volumetric Light" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "体积光"
+          }
+        }
+      }
+    },
+    "What fills the %@ channel: a layer or group read as grayscale, or solid black or white" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用什么填充 %@ 通道：以灰度读取的图层或组，或纯黑、纯白"
+          }
+        }
+      }
+    },
+    "Where the light comes from, behind the subject: 0° from the right, 90° from above" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "光源来自主体后方的方向：0° 为右侧，90° 为上方"
+          }
+        }
+      }
+    },
+    "Which way the colors spread" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "颜色分离的方向"
+          }
+        }
+      }
+    },
+    "Which way the copies step" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "副本偏移的方向"
+          }
+        }
+      }
+    },
+    "Width:Height" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "宽:高"
+          }
+        }
+      }
+    },
+    "Width:height, such as 4:5 or 3:2" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "宽:高，例如 4:5 或 3:2"
+          }
+        }
+      }
+    },
+    "“%@” already exists. Replace it?" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“%@”已存在。要替换吗？"
+          }
+        }
+      }
+    },
+    "“%@” has nothing to export" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“%@”没有可导出的内容"
+          }
+        }
+      }
+    },
+    "Delete Frame" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "删除帧"
+          }
+        }
+      }
+    },
+    "Duplicate Frame" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "复制帧"
+          }
+        }
+      }
+    },
+    "How long each frame shows" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "每帧显示的时间"
+          }
+        }
+      }
+    },
+    "Line layers up with each other, the selection, or the canvas when one is selected" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "将图层彼此对齐，或与选区、画布（选中时）对齐"
+          }
+        }
+      }
+    },
+    "Relink…" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "重新链接…"
+          }
+        }
+      }
+    },
+    "Smooth edges; turn off for hard pixel edges, like a pencil" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "平滑边缘；关闭后得到铅笔般的硬像素边缘"
+          }
+        }
+      }
+    },
+    "%@ (three or more layers)" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@（三个或更多图层）"
+          }
+        }
+      }
+    },
+    "Alpha" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alpha"
+          }
+        }
+      }
+    },
+    "Allow MCP control?" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "允许 MCP 控制？"
+          }
+        }
+      }
+    },
+    "Local MCP clients can view and edit open projects, import media, and save or export your work. You can change this in Settings → General." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "本地 MCP 客户端可以查看和编辑打开的项目、导入媒体，以及保存或导出你的作品。你可以在“设置 → 通用”中更改此设置。"
+          }
+        }
+      }
+    },
+    "Don’t Allow" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "不允许"
+          }
+        }
+      }
+    },
+    "Allow" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "允许"
+          }
+        }
+      }
     }
   },
   "version" : "1.0"

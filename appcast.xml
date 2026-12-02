@@ -3,20 +3,16 @@
   <channel>
     <title>Compositor</title>
     <item>
-      <title>Version 1.5.2</title>
-      <pubDate>Tue, 13 Oct 2026 21:00:59 +0000</pubDate>
-      <sparkle:version>48</sparkle:version>
-      <sparkle:shortVersionString>1.5.2</sparkle:shortVersionString>
+      <title>Version 1.8.1</title>
+      <pubDate>Sat, 28 Nov 2026 16:17:34 +0000</pubDate>
+      <sparkle:version>83</sparkle:version>
+      <sparkle:shortVersionString>1.8.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <link>https://github.com/robbietilton/Compositor/releases/tag/v1.5.2</link>
-      <changes><![CDATA[Camera Raw Shadows now matches Photoshop: dark areas lift the way they do there
-Open a RAW file straight into the Camera Raw Filter from the import dialog
-Reset any Camera Raw section from its header
-Clear any keyboard shortcut, or give one to CMYK Proof Colors and Gamut Warning
-Shortcuts on the Delete key can now be changed
-Custom keyboard shortcuts are kept when the app updates
-Update notices always show at full width]]></changes>
-      <enclosure url="https://github.com/robbietilton/Compositor/releases/download/v1.5.2/Compositor.dmg" sparkle:edSignature="9qU8ou0bNdyOFDBLRq4Pi0gTvxn45YhedlprVlswjDVVjQpxpzLNAVZRX2G9/Fu6qg8ykTrrk0QtuqqsAaDoDw==" length="8225504" type="application/octet-stream"/>
+      <link>https://github.com/robbietilton/Compositor/releases/tag/v1.8.1</link>
+      <changes><![CDATA[Light mode polish: lighter graphs in Levels, Curves and Camera Raw, clearer slider ends, and panel headers you can see
+Cleaner MCP settings with consistent text sizes
+More reliable Claude connection when Compositor has moved or been updated]]></changes>
+      <enclosure url="https://github.com/robbietilton/Compositor/releases/download/v1.8.1/Compositor.dmg" sparkle:edSignature="L9OHZFSX8vy8il/TqJKOkbcz6Cfs4nAyxmn3LOPwppqfB4bt8cMr7Jdx75YmZVWHpIcjsipFuB2gzpgpQ+zRCw==" length="9232922" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>

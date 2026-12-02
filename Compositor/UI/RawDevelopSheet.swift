@@ -19,7 +19,12 @@ struct RawDevelopSheet: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 16) {
-            Text("Develop “\(url.lastPathComponent)”").font(.title2.bold())
+            Text("Develop “\(url.lastPathComponent)”")
+                .font(.title2.bold())
+                .modifier(PanelTitleColor())
+                .lineLimit(1)
+                .frame(width: 560, alignment: .leading)
+                .help(url.lastPathComponent)
             ZStack {
                 RoundedRectangle(cornerRadius: 6).fill(Color.black.opacity(0.35))
                 if let preview {
@@ -68,10 +73,13 @@ struct RawDevelopSheet: View {
                         .help("Import, then open the Camera Raw Filter")
                     Button("Import") { session.finishRawDevelop(settings) }.keyboardShortcut(.defaultAction)
                 }
+                .roundedControls()
             }
             .disabled(session.rawImporting)
         }
         .padding(24).fixedSize()
+        .panelSurface()
+        .toggleStyle(.checkbox)
         .interactiveDismissDisabled(session.rawImporting)
         .task(id: revision) { await refreshPreview() }
         .onChange(of: settings) { _, _ in revision += 1 }
@@ -98,7 +106,7 @@ struct RawDevelopSheet: View {
         let title = String(localized: title)
         return HStack(spacing: 10) {
             Text(title).frame(width: 110, alignment: .leading)
-            Slider(value: value, in: range).frame(width: 300)
+            AppSlider(value: value, in: range).frame(width: 300)
             Text(String(format: "%.\(precision)f%@", value.wrappedValue, unit))
                 .monospacedDigit().foregroundStyle(.secondary)
                 .frame(width: 80, alignment: .trailing)

@@ -59,6 +59,11 @@ void camera_raw_statistics(const uint8_t *rgba, size_t width, size_t height, siz
 // it with a shadow-clip view (clipped channels dark on white). Alpha is kept.
 void adjust_camera_raw(uint8_t *rgba, size_t width, size_t height, size_t stride, const float *table, int grid,
                        int clipping);
+// The Metal lookup's supported table domain. The original CPU path handles other tables.
+int camera_raw_lookup_is_valid(const float *table, int grid);
+// Resolve GPU pixels near a rounding boundary with the original double-precision composed lookup.
+void camera_raw_repair_lookup(uint8_t *result, const uint8_t *source, const uint8_t *uncertain,
+                               size_t width, size_t height, size_t stride, const float *table, int grid);
 // Camera Raw Effects after Light and Color. Texture is a fine local contrast, Clarity a broader one.
 // Dehaze raises contrast and saturation when positive and lifts the shadows when negative. Glow, its
 // range, spread and warmth do nothing until `glow` is above zero: styles are 0 diffusion, 1 bloom,
@@ -101,6 +106,10 @@ void adjust_colored_vignette(uint8_t *rgba, size_t width, size_t height, size_t 
 void adjust_tonal_contrast(uint8_t *rgba, const uint8_t *blurred, size_t width, size_t height,
                            size_t stride, size_t blurredStride, double amount,
                            double shadows, double midtones, double highlights);
+// Set by the app to run Luminance noise reduction's non-local means on the GPU (MetalNonlocalMeans): `luma` and
+// `coverage` in, `out` the smoothed brightness, all width × height. Returns 0 to have it worked out here instead.
+extern int (*adjust_nonlocal_means_gpu)(const float *luma, const float *coverage, float *out, size_t width, size_t height,
+                                        int search, int patch, double h, double sigma);
 // Manual noise reduction, then sharpening. `scale` maps radius to preview pixels. Applied after the creative grade.
 void adjust_camera_raw_detail(uint8_t *rgba, size_t width, size_t height, size_t stride,
                               double sharpenAmount, double sharpenRadius, double sharpenDetail, double sharpenMasking,
